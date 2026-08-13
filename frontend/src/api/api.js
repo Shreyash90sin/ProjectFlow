@@ -1,4 +1,4 @@
-const BASE_URL = "http://localhost:5000/api";
+const BASE_URL = "https://projectflow-backend-esw0.onrender.com/api";
 
 // =========================
 // AUTH HELPERS
